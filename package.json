@@ -9,18 +9,18 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.7",
+    "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
-    "@uiw/react-md-editor": "^4.2.2",
-    "antd": "^6.6.8",
-    "firebase": "^13.1.0",
+    "@uiw/react-md-editor": "^4.2.4",
+    "antd": "^6.7.2",
+    "firebase": "^13.4.0",
     "hast-util-sanitize": "^5.0.2",
     "katex": "^0.19.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-firebase-hooks": "^5.1.1",
-    "react-router-dom": "^7.18.5",
+    "react-router-dom": "^7.18.7",
     "rehype-katex": "^7.0.1",
     "rehype-sanitize": "^6.0.0",
     "remark-math": "^6.0.0"
@@ -36,14 +36,14 @@
   "devDependencies": {
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.8",
+    "@testing-library/user-event": "^14.6.13",
     "@types/katex": "^0.16.8",
-    "@vitejs/plugin-react": "^6.2.1",
-    "firebase-admin": "^14.5.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "firebase-admin": "^14.5.1",
     "jsdom": "^30.0.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5",
-    "wrangler": "4.156.2"
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1",
+    "wrangler": "4.168.0"
   }
 }
