@@ -20,3 +20,5 @@ overrides:
   minimatch: ^11.0.1
   glob: ^14.0.2
   katex: ^0.19.1
+  # wrangler's miniflare pins an older ws (GHSA-37g9-w4hg-h9qr).
+  ws@>=8.0.0 <8.23.0: ^8.23.0
